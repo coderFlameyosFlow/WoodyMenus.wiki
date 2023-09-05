@@ -1,6 +1,8 @@
 # Woody - Performance
 On average, Woody (theoretically triumph-gui fork) is 2.31x faster than triumph-gui *on average* (when setting up a menu, such as adding, etc etc)
+
 Without benchmarks, I'm basically typing BS.
+
 With **THESE** benchmarks, you'll believe me (Calculated with `System.nanoTime()`)
 
 (Wallahi (Islamic equivalent to "I swear to god") there was no purposeful cheating)
@@ -14,6 +16,7 @@ The following benchmarks was calculated on:
 ![triumphL](https://github.com/coderFlameyosFlow/WoodyMenus/assets/49708496/685e1ce8-5ede-414f-b187-5315a59da72e)
 
 Those are just 2 benchmarks of some of my best benchmarks executing:
+
 Woody:
 ```java
 Menu exampleMenu = new Menu(3, "Example Menu");
@@ -124,4 +127,4 @@ menu.setCloseAction((event, result) -> { // both are mandatory
 });
 ```
 
-Much more!
+And much more!
