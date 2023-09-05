@@ -3,6 +3,8 @@ On average, Woody (theoretically triumph-gui fork) is 2.31x faster than triumph-
 Without benchmarks, I'm basically typing BS.
 With **THESE** benchmarks, you'll believe me (Calculated with `System.nanoTime()`)
 
+(Wallahi (Islamic equivalent to "I swear to god") there was no purposeful cheating)
+
 The following benchmarks was calculated on:
 - AMD Athlon X2 64 Dual Core 3800+ Processor
 - 3GB DDR2 677MHz Ram (or exactly 2.8gb ram)
