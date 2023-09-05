@@ -1,1 +1,0 @@
-This sidebar you'll learn more about Menus.
