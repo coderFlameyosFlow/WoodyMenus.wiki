@@ -59,7 +59,7 @@ return gui;
 
 Notice that they're very similar syntax-wise except for a few method names
 
-# Woody Specialty Features
+# Woody - Specialty Features
 
 MenuItem ease-of-editing:
 ```java
@@ -78,3 +78,48 @@ Menu menu = MenuLayoutBuilder.bind(charAsItem)
                       .row("X       X")
                       .row("X       X")
                       .row("XXXXXXXXX")
+                      .createMenu("&aSICKK");
+```
+
+Custom, and Fast Iteration: (Thanks to Mqzen's Collaboration)
+```java
+// Without "Iterable<MenuItem>" magic
+MenuIterator<MenuItem> iterator = menu.iterator();
+while (iterator.hasNext()) {
+    MenuItem item = iterator.next();
+    // ...
+}
+
+// you have the ability to use the custom .iterator() methods like: (one example)
+MenuIterator<MenuItem> iterator = menu.iterator(MenuIterator.IterationDirection.VERTICAL); // now it searches from up to down and when it's max row and not max column, column is updated and row is 1.
+while (iterator.hasNext()) {
+    MenuItem item = iterator.next();
+    // ...
+}
+
+// With "Iterable<MenuItem>" magic
+for (MenuItem item : menu) { // how nice of you java
+    // ...
+}
+```
+
+Slot-based getting and setting:
+```java
+Slot slot = new Slot(1, 1); // slot = 0
+Slot slotTwo = new Slot(6, 1); // slot = 45
+
+Optional<MenuItem> item = menu.get(slot);
+MenuItem itemTwo = menu.getItem(slotTwo);
+```
+
+non-close-able menus: (just use it wisely or you'll probably have a plugin everyone hates)
+```java
+menu.setCloseAction((event, result) -> { // both are mandatory
+    // ...
+    boolean shouldRemove = shouldRemove(event); // not a real method
+    if (shouldRemove) result.set(Result.denied());
+    // ...
+});
+```
+
+Much more!
