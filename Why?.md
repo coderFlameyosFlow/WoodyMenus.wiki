@@ -69,7 +69,7 @@ Notice that they're very similar syntax-wise except for a few method names
 MenuItem ease-of-editing:
 ```java
 MenuItem item = ...;
-item = item.editor().emptyLore().setName("&aCool Right?").done();
+item.editor().emptyLore().setName("&aCool Right?").done(); // item will be changed without need for a set or update.
 ```
 
 MenuLayoutBuilder menu building: (Experimental)
