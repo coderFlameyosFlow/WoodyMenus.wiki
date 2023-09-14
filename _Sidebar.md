@@ -1,3 +1,6 @@
 - [Why](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Why%3F)
    - [Performance](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Why%3F#woody---performance)
    - [Specialty Features](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Why%3F#woody---specialty-features)
+- [Menus](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Menus)
+   - [Menu Types](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Menus#menu-types)
+   - [Implementation Types](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Menus#menu-implementation-types)
