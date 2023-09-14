@@ -8,7 +8,7 @@ Menus have a bunch of inventory types, some lose their functionality when using 
 - BREWING
 
 ## Menu *Implementation Types*
-Menu:
+### Menu:
 
 it's a regular Inventory with many more features and faster than a normal spigot Inventory.
 
@@ -16,7 +16,18 @@ It's a basic menu for creating interactive menus in Spigot plugins. It allows yo
 
 Generally, all Menus run on only one event, this can prevent boilerplate, improve memory and performance (this is normal menus library behavior, I'm not special haha)
 
-PaginatedMenu:
+The example usage and initialization of Menu is:
+```java
+// I know that it's not a good idea to have inconsistent ways of making different menu like new Menu and PaginatedMenu#create
+// this inconsistency is only temporary
+
+Menu menu = new Menu(5, "Menu");
+
+// helpers
+Filler filler = menu.getFiller(); // fills borders or the entire menu
+```
+
+### PaginatedMenu:
 it's a class that allows you to create menus with multiple pages. 
 
 It automatically handles pagination by dividing your menu items into pages based on the specified page size. 
@@ -32,4 +43,25 @@ It's a more advanced Menu generally, it's been implemented in many popular inven
 - InventoryFramework
 - and much more.
 
-More coming out one day (inshallah)
+The example usage and initialization of PaginatedMenu is:
+```java
+// there are many more constructors but this is the recommended
+PaginatedMenu menu = PaginatedMenu.create(Pages.create("Menu", 5, 3)); // 5 = rows, 3 = page count (how many pages this menu will contain by default)
+
+// or with pre-set modifiers
+PaginatedMenu menu = PaginatedMenu.create(Pages.create("Menu", 5, 3), EnumSet.of(Modifier.PREVENT_ITEM_REMOVAL, ...));
+
+// menu helpers
+PageDecoration decoration = menu.getPageDecorator(); // decorate borders and the entire menu too
+Pages pages = menu.getPages(); // get pages, add/set/remove items in every page (might be performance costly if not done right), etc
+```
+
+PaginatedMenu#getFiller **will** work but only for the current page.
+
+#### PaginatedMenu#getPages CAUTION
+using Pages#setPageItems, Pages#addPageItems and Pages#removePageItems ***can*** be performance-expensive and be used properly.
+often, the better solution is to have your own pages loop and do stuff and that way you can have the best performance.
+
+use them when all you need can just be a few methods or you can't use a for loop for some reason.
+
+**More coming out** (inshallah)
