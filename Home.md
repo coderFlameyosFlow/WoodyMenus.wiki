@@ -6,7 +6,7 @@ Discord: right [here](https://discord.gg/Zj6KBS7UwX)
 Woody is **based on triumph-gui**, so far it's has better performance, more up to date with performance and features, and more.
 
 Do you like speed? woody is for you.
-Do you like boilerplate? InventoryFramework is for you.
+Do you like boilerplate? Raw Spigot Inventories
 
 How to add to your project:
 ```java
