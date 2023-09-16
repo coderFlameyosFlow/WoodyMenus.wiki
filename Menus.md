@@ -45,11 +45,10 @@ It's a more advanced Menu generally, it's been implemented in many popular inven
 
 The example usage and initialization of PaginatedMenu is:
 ```java
-// there are many more constructors but this is the recommended
-PaginatedMenu menu = PaginatedMenu.create(Pages.create("Menu", 5, 3)); // 5 = rows, 3 = page count (how many pages this menu will contain by default)
+PaginatedMenu menu = PaginatedMenu.create("Menu", 5, 3); // 5 = rows, 3 = page count (how many pages this menu will contain by default)
 
 // or with pre-set modifiers
-PaginatedMenu menu = PaginatedMenu.create(Pages.create("Menu", 5, 3), EnumSet.of(Modifier.PREVENT_ITEM_REMOVAL, ...));
+PaginatedMenu menu = PaginatedMenu.create("Menu", 5, 3, EnumSet.of(Modifier.PREVENT_ITEM_REMOVAL, ...));
 
 // menu helpers
 PageDecoration decoration = menu.getPageDecorator(); // decorate borders and the entire menu too
