@@ -16,3 +16,6 @@
 - [Filling](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Filling-&-Decoration)
    - [Normal Menu Filling](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Filling-&-Decoration#filling-non-paginated-menus)
    - [Pagination Decoration](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Filling-&-Decoration#paginated-decoration)
+- [Iteration](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Iteration)
+   - [Normal Menu Iteration](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Iteration#iterating-through-normal-menus)
+   - [PaginatedMenu Iteration](https://github.com/coderFlameyosFlow/WoodyMenus/wiki/Iteration#iterating-through-paginated-menus)
