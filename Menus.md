@@ -63,4 +63,14 @@ often, the better solution is to have your own pages loop and do stuff and that 
 
 use them when all you need can just be a few methods or you can't use a for loop for some reason.
 
+## Opening the Menu
+Use this to open the menu for a Player:
+
+```java
+menu.open(player);
+
+// if you're using SeparatedPagedMenu
+menu.open();
+```
+
 **More coming out** (inshallah)
