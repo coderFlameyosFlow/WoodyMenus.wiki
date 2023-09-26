@@ -38,7 +38,7 @@ menu.setItem(new Slot(1, 5), itStack); // converts to MenuItem
 menu.setItem(new Slot(5) /* slot 5 */, itStack); // converts to MenuItem
 ```
 
-## Remove Items
+## Removing Items
 This is how you remove items in ANY menu:
 
 ```java
